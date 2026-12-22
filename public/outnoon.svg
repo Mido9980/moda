@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1318 200" preserveAspectRatio="none">
+  <defs>
+    <g id="o">
+      <path fill-rule="evenodd" d="M100 0C160 0 200 42 200 100S160 200 100 200 0 158 0 100 40 0 100 0ZM100 54C77 54 64 71 64 100S77 146 100 146 136 129 136 100 123 54 100 54Z" />
+    </g>
+    <path id="n" d="M0 197V3H60L120 96V3H180V197H120L60 105V197Z" />
+  </defs>
+  <use href="#o"/>
+  <path d="M203 3H267V115Q267 147 294 147T321 115V3H385V115Q385 200 294 200T203 115Z"/>
+  <path d="M390 3H541V59H497V197H434V59H390Z"/>
+  <use href="#n" x="546"/>
+  <use href="#o" x="730"/>
+  <use href="#o" x="934"/>
+  <use href="#n" x="1138"/>
+</svg>
